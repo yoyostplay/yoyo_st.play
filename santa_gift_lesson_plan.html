@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《聖誕老公公的送禮大冒險》親子共玩指南與語言治療教案｜悠悠語言治療師</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fredoka:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <style>
+    /* Tier 4 Fun & Playful · Educational Guide & Lesson Plan · Answer-first hero · Ice-tint #F6F9FC + Berry Red #D62839 + Pine Green #1B7A4B + Warm Gold #E09F1F · 0px/pill accents · Open canvas (0 cards) · Inline SVG flow & progression charts */
+    :root {
+      --paper: #F6F9FC;
+      --ink: #111827;
+      --ink2: #2C3646;
+      --mute: #4B5565;
+      --hair: #CBD5E1;
+      --accent: #D62839;
+      --accent-text: #9E1422;
+      --accent-2: #1B7A4B;
+      --accent-2-text: #115735;
+      --accent-3: #C9820B;
+      --pad-x: clamp(24px, 10.4vw, 112px);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: "Noto Sans TC", "Fredoka", -apple-system, BlinkMacSystemFont, sans-serif;
+      font-size: 16.5px;
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      padding: 68px var(--pad-x) 92px;
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      column-gap: 24px;
+    }
+
+    .col-full { grid-column: 1 / -1; }
+    .measure { max-width: 68ch; }
+
+    /* Hero */
+    .hero {
+      grid-column: 1 / -1;
+      padding-bottom: 44px;
+      border-bottom: 2px dashed rgba(27, 122, 75, 0.28);
+      position: relative;
+    }
+
+    .hero-tag {
+      display: inline-block;
+      font-family: "Caveat", "Noto Sans TC", cursive;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--accent-2-text);
+      transform: rotate(-1.5deg);
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-family: "Fredoka", "Noto Sans TC", sans-serif;
+      font-size: clamp(38px, 5.8vw, 74px);
+      font-weight: 900;
+      line-height: 1.12;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin: 0 0 18px;
+      text-wrap: pretty;
+    }
+
+    .deck {
+      font-size: 19px;
+      line-height: 1.65;
+      color: var(--ink2);
+      max-width: 62ch;
+      margin: 0 0 28px;
+    }
+
+    .hero-answer-strip {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--hair);
+    }
+
+    .hero-stat-num {
+      font-family: "Fredoka", "Noto Sans TC", sans-serif;
+      font-size: 38px;
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--accent-text);
+      margin-bottom: 4px;
+    }
+
+    .hero-stat-num.green { color: var(--accent-2-text); }
+    .hero-stat-num.gold { color: var(--accent-3); }
+
+    .hero-stat-label {
+      font-size: 15px;
+      color: var(--ink2);
+      line-height: 1.5;
+    }
+
+    /* Sections */
+    .sec {
+      grid-column: 1 / -1;
+      margin-top: 88px;
+    }
+
+    .sec-s {
+      grid-column: 1 / -1;
+      margin-top: 64px;
+    }
+
+    h2 {
+      font-family: "Fredoka", "Noto Sans TC", sans-serif;
+      font-size: clamp(28px, 3.4vw, 42px);
+      font-weight: 700;
+      line-height: 1.22;
+      color: var(--ink);
+      margin: 0 0 18px;
+      text-wrap: pretty;
+    }
+
+    h3 {
+      font-family: "Fredoka", "Noto Sans TC", sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.35;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+
+    p {
+      margin: 0 0 16px;
+      color: var(--ink2);
+    }
+
+    /* Asymmetric split */
+    .split {
+      display: grid;
+      grid-template-columns: repeat(12, minmax(0, 1fr));
+      gap: 24px;
+      align-items: start;
+    }
+
+    .split-left { grid-column: 1 / 5; }
+    .split-right { grid-column: 5 / -1; }
+
+    /* Open 3-col / 2-col strips */
+    .strip-3 {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 28px;
+      padding-top: 22px;
+      border-top: 1px solid var(--hair);
+      margin-top: 22px;
+    }
+
+    .strip-2 {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 32px;
+      padding-top: 22px;
+      border-top: 1px solid var(--hair);
+      margin-top: 22px;
+    }
+
+    .step-num {
+      display: inline-block;
+      font-family: "Fredoka", sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      line-height: 1;
+      color: var(--accent-text);
+      margin-bottom: 8px;
+    }
+
+    .step-num.green { color: var(--accent-2-text); }
+    .step-num.gold { color: var(--accent-3); }
+
+    /* Wavy SVG divider */
+    .wavy-divider {
+      grid-column: 1 / -1;
+      margin-top: 64px;
+      display: flex;
+      justify-content: center;
+    }
+
+    /* Lists */
+    ul.clean-list, ol.clean-list {
+      margin: 0;
+      padding-left: 22px;
+      color: var(--ink2);
+    }
+
+    ul.clean-list li, ol.clean-list li {
+      margin-bottom: 10px;
+    }
+
+    /* Pull quote */
+    .pull-quote {
+      grid-column: 1 / -1;
+      margin: 72px 0 0;
+      padding: 28px 0 28px 28px;
+      border-left: 4px solid var(--accent);
+      max-width: 58ch;
+    }
+
+    .pull-quote p {
+      font-size: clamp(22px, 2.5vw, 30px);
+      font-weight: 700;
+      line-height: 1.45;
+      color: var(--ink);
+      margin: 0 0 8px;
+    }
+
+    .pull-quote cite {
+      font-style: normal;
+      font-size: 14px;
+      color: var(--mute);
+    }
+
+    /* Figures & SVG charts */
+    figure {
+      margin: 34px 0 0;
+      padding: 0;
+    }
+
+    .fig-title {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.3;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+
+    figcaption {
+      font-size: 13px;
+      color: var(--mute);
+      margin-top: 10px;
+    }
+
+    .svg-mark { transition: opacity 0.15s ease; }
+    svg:hover .svg-mark:not(:hover) { opacity: 0.72; }
+
+    /* Open Tables */
+    .table-wrap {
+      overflow: visible;
+      margin-top: 20px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 15px;
+      line-height: 1.55;
+      text-align: left;
+    }
+
+    th {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--mute);
+      padding: 12px 12px 10px 0;
+      border-bottom: 2px solid var(--ink);
+      white-space: nowrap;
+    }
+
+    td {
+      padding: 12px 12px 12px 0;
+      border-bottom: 1px solid var(--hair);
+      color: var(--ink2);
+      vertical-align: top;
+    }
+
+    td.nowrap { white-space: nowrap; font-weight: 700; color: var(--ink); }
+    td strong { color: var(--ink); }
+
+    /* Full-bleed band (max 1) */
+    .band {
+      grid-column: 1 / -1;
+      margin-top: 84px;
+      margin-inline: calc(-1 * var(--pad-x));
+      padding: 56px var(--pad-x);
+      background: #10241B;
+      color: #F8FAFC;
+    }
+
+    .band h2, .band h3 { color: #FFFFFF; }
+    .band p, .band li { color: #E2E8F0; }
+    .band .band-accent { color: #FCD34D; font-weight: 700; }
+    .band .strip-3 { border-top-color: rgba(255, 255, 255, 0.22); }
+
+    /* Author footer */
+    .doc-footer {
+      grid-column: 1 / -1;
+      margin-top: 72px;
+      padding-top: 20px;
+      border-top: 1px solid var(--hair);
+      font-size: 14px;
+      color: var(--mute);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    @media screen and (max-width: 820px) {
+      .hero-answer-strip, .strip-3, .strip-2 {
+        grid-template-columns: 1fr;
+        gap: 20px;
+      }
+      .split-left, .split-right {
+        grid-column: 1 / -1;
+      }
+      .table-wrap {
+        overflow-x: auto;
+      }
+    }
+
+    @media print {
+      @page { size: A4; margin: 12mm 8mm; background: var(--paper, #fff); }
+      :root { --pad-x: 4mm; }
+      html, body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      body { margin: 0 !important; padding: 0 var(--pad-x) !important; }
+      *:not(.img-wrap) { overflow: visible !important; }
+      * { white-space: normal !important; }
+      section, .sec, .sec-s { margin-top: 32px !important; }
+      table { display: table !important; width: 100% !important; max-width: 100% !important; table-layout: auto !important; border-collapse: collapse; font-size: 12px; }
+      thead { display: table-header-group; }
+      tfoot { display: table-row-group; }
+      th, td { overflow-wrap: break-word; padding: 6px 8px !important; }
+      img, svg { max-width: 100% !important; max-height: 185mm; height: auto; }
+      pre, code { white-space: pre-wrap !important; overflow-wrap: break-word; }
+      tr, li, dt, dd, img, svg, figure, blockquote, pre, article, section > div > div, section > div:has(> h2:last-child, > h3:last-child) { break-inside: avoid; }
+      h1, h2, h3, h4, h5, h6, dt, :first-child:has(+ h2, + h3, + h4) { break-after: avoid; break-inside: avoid; }
+      p { orphans: 3; widows: 3; }
+      main > :last-child, section:last-child, ol:last-child, ul:last-child, li:last-child { margin-bottom: 0 !important; }
+      .hero-answer-strip, .strip-3, .strip-2, .split { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO: Answer-First -->
+  <header class="hero">
+    <div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px;">
+      <span class="hero-tag">悠悠語言治療師 · 親子共玩與臨床教案</span>
+      <svg width="96" height="28" viewBox="0 0 96 28" aria-hidden="true">
+        <circle cx="14" cy="14" r="5" fill="#D62839" />
+        <path d="M46 4 L49 11 L56 14 L49 17 L46 24 L43 17 L36 14 L43 11 Z" fill="#C9820B" />
+        <circle cx="80" cy="14" r="6" fill="#1B7A4B" />
+      </svg>
+    </div>
+
+    <h1>《聖誕老公公的送禮大冒險》<br>適用對象、玩法與語言互動教案</h1>
+    <p class="deck">
+      這是一套為 <strong>3 至 6 歲學齡前幼兒</strong> 設計的觸控操作互動繪本遊戲，透過「雪地尋寶」與「聽懂需求送禮物」兩個階段，在節慶遊戲情境中自然練習精細動作、詞彙命名、聽覺理解與生活問題解決。
+    </p>
+
+    <div class="hero-answer-strip">
+      <div>
+        <div class="hero-stat-num">3–6 歲</div>
+        <div class="hero-stat-label">適合幼兒園小、中、大班，以及需要詞彙與句意理解支持的孩子</div>
+      </div>
+      <div>
+        <div class="hero-stat-num green">3 關 × 5 組</div>
+        <div class="hero-stat-label">共 15 種日常物品與動物／人物情境，難度由具體感官進階到生活推論</div>
+      </div>
+      <div>
+        <div class="hero-stat-num gold">10–15 分鐘</div>
+        <div class="hero-stat-label">單次親子共玩或治療課堂黃金專注時間，每關完成皆有明確成就回饋</div>
+      </div>
+    </div>
+  </header>
+
+  <!-- SECTION 1: WHO IS IT FOR -->
+  <section class="sec">
+    <div class="split">
+      <div class="split-left">
+        <h2>哪些小朋友最適合玩這套遊戲？</h2>
+        <p>遊戲採用手繪水彩插畫、無文字壓力的全語音引導，不識字的孩子也能靠耳朵聽與眼睛看完成任務。</p>
+      </div>
+      <div class="split-right">
+        <p>在臨床與居家陪伴上，這組遊戲特別能對應四種發展需求的孩子，家長或老師可依照孩子目前的語言能力選擇共玩切入點：</p>
+        <div class="strip-2">
+          <div>
+            <h3>1. 詞彙擴展與命名練習期（3–4 歲）</h3>
+            <p>正在累積名詞與形容詞（如「<strong>紅色的長圍巾</strong>」、「<strong>軟綿綿的雲朵枕頭</strong>」）的孩子。透過刮出禮物時的語音提示，練習指認與仿說物品名稱及特徵。</p>
+          </div>
+          <div>
+            <h3>2. 聽覺理解與因果推論期（4–5 歲）</h3>
+            <p>已經能說短句，但常在聽完別人一句話後抓不到重點的孩子。第二階段必須聽懂角色遇到的困難（例如「脖子好冷」、「牙齒黏黏的」），再選出對應的工具。</p>
+          </div>
+          <div>
+            <h3>3. 需要手眼協調與視知覺練習者</h3>
+            <p>第一階段要求「把雪堆刮開超過 65%」才會露出完整禮物，再手動拖曳放進雪橇袋。這個過程能練習手指持續控制、視動整合與專注力。</p>
+          </div>
+          <div>
+            <h3>4. 語言發展遲緩或害羞不敢開口的孩子</h3>
+            <p>因為遊戲有「點角色就重播語音」的機制，孩子可以先靠點擊與拖曳建立成功經驗，降低開口壓力，再由大人陪著一起模仿角色的語氣。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- WAVY DIVIDER -->
+  <div class="wavy-divider" aria-hidden="true">
+    <svg width="260" height="18" viewBox="0 0 260 18" fill="none">
+      <path d="M4 9 Q 20 2, 36 9 T 68 9 T 100 9 T 132 9 T 164 9 T 196 9 T 228 9 T 256 9" stroke="#D62839" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 6" />
+    </svg>
+  </div>
+
+  <!-- SECTION 2: HOW TO PLAY -->
+  <section class="sec-s">
+    <h2>遊戲怎麼玩？雙階段任務設計解析</h2>
+    <p class="measure">每一關都拆成「先找禮物、再送禮物」兩段節奏，讓孩子先熟悉這 5 樣物品的樣子與名稱，接著再進入聽覺配對，減少一次面對過多資訊的挫折感。</p>
+
+    <div class="strip-3">
+      <div>
+        <span class="step-num">01</span>
+        <h3>第一階段：雪地刮刮樂＋裝袋</h3>
+        <p>畫面上有 5 個小雪堆，各露出一點禮物的邊角。請孩子用手指（或滑鼠）在雪堆上來回擦拭，<strong>刮除超過 65% 的雪花覆蓋</strong>，禮物就會完整現身；接著把禮物拖進上方的雪橇袋中，系統會唸出「這是一條紅色的長圍巾！」。</p>
+      </div>
+      <div>
+        <span class="step-num green">02</span>
+        <h3>第二階段：聽需求＋配對送禮</h3>
+        <p>系統會打亂 5 位小動物或小朋友的順序。點一下角色（或對話框），就會聽到他面臨的困難。請孩子從下方雪橇禮物列中，拖曳正確的禮物送到角色身上，成功後角色會開心道謝並自動進入下一關。</p>
+      </div>
+      <div>
+        <span class="step-num gold">03</span>
+        <h3>小幫手按鈕設計</h3>
+        <p>右上角的<strong>黃色喇叭鈕</strong>可重播當前提示語音；若某一個小關卡孩子想重新練習，點<strong>重新開始按鈕</strong>只會重置目前的階段，不會讓整輪進度白費，非常適合課堂反覆練習。</p>
+      </div>
+    </div>
+
+    <figure>
+      <div class="fig-title">從「手部尋寶」到「聽懂線索」：兩階段訓練的核心能力路徑</div>
+      <svg viewBox="0 0 700 290" width="100%" role="img" aria-label="遊戲兩階段訓練能力路徑圖">
+        <!-- Stage 1 Column -->
+        <g class="svg-mark">
+          <title>第一階段：刮除雪堆 65% 並拖曳入袋</title>
+          <rect x="20" y="34" width="200" height="72" rx="14" fill="#FFFFFF" stroke="#1B7A4B" stroke-width="2.5" />
+          <text x="120" y="64" text-anchor="middle" font-size="16" font-weight="700" fill="#115735">階段一：刮開雪堆 &gt; 65%</text>
+          <text x="120" y="88" text-anchor="middle" font-size="13.5" fill="#2C3646">部分遮蔽辨識 · 手指控制</text>
+        </g>
+
+        <line x1="220" y1="70" x2="250" y2="70" stroke="#CBD5E1" stroke-width="2.5" />
+        <polygon points="250,64 262,70 250,76" fill="#4B5565" />
+
+        <g class="svg-mark">
+          <title>裝進雪橇袋並聆聽物品名稱</title>
+          <rect x="262" y="34" width="186" height="72" rx="14" fill="#FFFFFF" stroke="#C9820B" stroke-width="2.5" />
+          <text x="355" y="64" text-anchor="middle" font-size="16" font-weight="700" fill="#9A5B00">拖曳裝袋 · 物品輸入</text>
+          <text x="355" y="88" text-anchor="middle" font-size="13.5" fill="#2C3646">建立詞彙庫 · 形容詞特徵</text>
+        </g>
+
+        <line x1="448" y1="70" x2="478" y2="70" stroke="#CBD5E1" stroke-width="2.5" />
+        <polygon points="478,64 490,70 478,76" fill="#4B5565" />
+
+        <g class="svg-mark">
+          <title>第二階段：聽懂角色需求並完成配對</title>
+          <rect x="490" y="34" width="190" height="72" rx="14" fill="#FFFFFF" stroke="#D62839" stroke-width="2.5" />
+          <text x="585" y="64" text-anchor="middle" font-size="16" font-weight="700" fill="#9E1422">階段二：聽需求送禮</text>
+          <text x="585" y="88" text-anchor="middle" font-size="13.5" fill="#2C3646">聽覺理解 · 因果配對推論</text>
+        </g>
+
+        <!-- Bottom Outcome Track -->
+        <line x1="120" y1="106" x2="120" y2="164" stroke="#1B7A4B" stroke-width="2" stroke-dasharray="4 4" />
+        <line x1="355" y1="106" x2="355" y2="164" stroke="#C9820B" stroke-width="2" stroke-dasharray="4 4" />
+        <line x1="585" y1="106" x2="585" y2="164" stroke="#D62839" stroke-width="2" stroke-dasharray="4 4" />
+
+        <g class="svg-mark">
+          <title>精細動作與視知覺目標</title>
+          <rect x="20" y="164" width="200" height="92" rx="12" fill="#EBF5F0" />
+          <text x="120" y="192" text-anchor="middle" font-size="14.5" font-weight="700" fill="#115735">動作與專注力目標</text>
+          <text x="120" y="217" text-anchor="middle" font-size="13.5" fill="#2C3646">手眼協調、持續擦拭力道</text>
+          <text x="120" y="239" text-anchor="middle" font-size="13.5" fill="#2C3646">部分特徵猜測（背景區辨）</text>
+        </g>
+
+        <g class="svg-mark">
+          <title>語意與詞彙目標</title>
+          <rect x="262" y="164" width="186" height="92" rx="12" fill="#FEF7E6" />
+          <text x="355" y="192" text-anchor="middle" font-size="14.5" font-weight="700" fill="#8A5200">語意與詞彙目標</text>
+          <text x="355" y="217" text-anchor="middle" font-size="13.5" fill="#2C3646">「顏色／形狀＋名詞」片語</text>
+          <text x="355" y="239" text-anchor="middle" font-size="13.5" fill="#2C3646">仿說與主動命名練習</text>
+        </g>
+
+        <g class="svg-mark">
+          <title>語用與聽覺理解目標</title>
+          <rect x="490" y="164" width="190" height="92" rx="12" fill="#FDF0F1" />
+          <text x="585" y="192" text-anchor="middle" font-size="14.5" font-weight="700" fill="#9E1422">語用與理解目標</text>
+          <text x="585" y="217" text-anchor="middle" font-size="13.5" fill="#2C3646">聽懂「誰、怎麼了、需要什麼」</text>
+          <text x="585" y="239" text-anchor="middle" font-size="13.5" fill="#2C3646">練習道謝與情緒同理詞</text>
+        </g>
+      </svg>
+      <figcaption>圖示說明：依據《聖誕老公公的送禮大冒險》雙階段遊戲機制所對應的幼兒發展訓練路徑。</figcaption>
+    </figure>
+  </section>
+
+  <!-- PULL QUOTE -->
+  <blockquote class="pull-quote">
+    <p>「平板不是孩子的保母，而是大人和孩子一起說故事的道具。把答案交給孩子慢慢想，比很快破關更重要。」</p>
+    <cite>—— 悠悠語言治療師 · 親子共玩核心原則</cite>
+  </blockquote>
+
+  <!-- FULL-BLEED BAND: HOW PARENTS CO-PLAY -->
+  <section class="band">
+    <h2>家長如何與小朋友互動共玩？（語言治療師的四個引導秘訣）</h2>
+    <p class="measure">比起讓孩子一個人安靜滑平板，大人坐在旁邊「一起演、一起猜」，能讓語言刺激量翻倍。共玩時可以善用以下四個簡單技巧：</p>
+
+    <div class="strip-3">
+      <div>
+        <span class="band-accent">秘訣一 · 製造「猜猜看」的懸疑感</span>
+        <h3>刮開一點點先停下來</h3>
+        <p>當雪堆只露出一角或刮到一半時，先別急著幫孩子刮完！可以問：「你看，紅紅長長的是什麼呀？」「猜猜看，這可以拿來做什麼？」等孩子猜完再一起刮開對答案。</p>
+      </div>
+      <div>
+        <span class="band-accent">秘訣二 · 等待 3–5 秒不搶答</span>
+        <h3>讓孩子先試著說「為什麼」</h3>
+        <p>聽到小動物說出需求後，如果孩子馬上把禮物拖過去，大人可以笑著問一句：「哇！為什麼要送給長頸鹿圍巾呢？」如果孩子答不出來，再示範說：「因為牠脖子好長、好冷對不對？」</p>
+      </div>
+      <div>
+        <span class="band-accent">秘訣三 · 幫孩子把句子變長（擴展法）</span>
+        <h3>從 1 個詞變成完整短句</h3>
+        <p>如果孩子指著螢幕只說「雨傘！」或「小鴨！」，大人可以溫柔地幫他接龍並加長句子：「對！<strong>小鴨鴨下雨了，需要彩色的雨傘</strong>！」讓孩子自然聽見完整的因果句型。</p>
+      </div>
+    </div>
+    <p style="margin-top:24px; margin-bottom:0;" class="measure">
+      <span class="band-accent">秘訣四 · 扮演小動物回應：</span> 當角色收到禮物開心說「謝謝你！」時，大人可以伸出手跟孩子擊掌或抱抱，模仿角色語氣說「謝謝小幫手！」，練習社交互動中的道謝與輪替對話。
+    </p>
+  </section>
+
+  <!-- SECTION 3: LESSON PLAN -->
+  <section class="sec">
+    <h2>三關漸進式語言治療／親子共玩教案</h2>
+    <p class="measure">本遊戲的 3 個關卡依照認知與語意難度遞增設計，以下提供完整的課堂／居家教學教案結構，可視孩子的年齡一次玩 1 關（約 5 分鐘）或一次挑戰 3 關。</p>
+
+    <figure>
+      <div class="fig-title">三關難度由「身體感官」漸進至「戶外問題解決」</div>
+      <svg viewBox="0 0 700 220" width="100%" role="img" aria-label="三關難度與語言能力進階階梯圖">
+        <line x1="40" y1="184" x2="660" y2="184" stroke="#CBD5E1" stroke-width="2" />
+
+        <g class="svg-mark">
+          <title>第一關：基本生理與感官需求（3-4 歲入門）</title>
+          <rect x="52" y="114" width="175" height="70" rx="8" fill="#1B7A4B" />
+          <text x="139" y="143" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">第一關 · 基礎感官</text>
+          <text x="139" y="166" text-anchor="middle" font-size="13" fill="#EBF5F0">冷、暗、餓、下雨、敲打</text>
+          <text x="139" y="98" text-anchor="middle" font-size="13.5" font-weight="700" fill="#115735">具體直覺配對（3–4歲）</text>
+        </g>
+
+        <g class="svg-mark">
+          <title>第二關：生活習慣與工具功能（4-5 歲進階）</title>
+          <rect x="262" y="80" width="175" height="104" rx="8" fill="#C9820B" />
+          <text x="349" y="118" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">第二關 · 生活與探索</text>
+          <text x="349" y="142" text-anchor="middle" font-size="13" fill="#FEF7E6">刷牙、睡覺、畫畫、放大、澆水</text>
+          <text x="349" y="64" text-anchor="middle" font-size="13.5" font-weight="700" fill="#8A5200">工具功能理解（4–5歲）</text>
+        </g>
+
+        <g class="svg-mark">
+          <title>第三關：空間與生活問題解決（5-6 歲挑戰）</title>
+          <rect x="472" y="44" width="175" height="140" rx="8" fill="#D62839" />
+          <text x="559" y="94" text-anchor="middle" font-size="15.5" font-weight="700" fill="#FFFFFF">第三關 · 問題解決</text>
+          <text x="559" y="118" text-anchor="middle" font-size="13" fill="#FDF0F1">擦傷、夠不到、防沉、裝飾</text>
+          <text x="559" y="28" text-anchor="middle" font-size="13.5" font-weight="700" fill="#9E1422">情境因果推論（5–6歲）</text>
+        </g>
+      </svg>
+      <figcaption>圖示說明：三關在詞彙抽象度與生活推論要求上的分級設計。</figcaption>
+    </figure>
+
+    <div class="table-wrap" style="margin-top:40px;">
+      <table>
+        <thead>
+          <tr>
+            <th>教學階段</th>
+            <th>建議時間</th>
+            <th>核心活動內容</th>
+            <th>治療師／家長引導重點與提問句型</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="nowrap">一、暖身導入</td>
+            <td class="nowrap">2 分鐘</td>
+            <td>打開開始畫面，觀察聖誕老公公和雪橇，建立「小幫手任務」角色。</td>
+            <td>「你看！聖誕老公公的禮物不小心掉在雪地裡了，我們一起幫他找回來，送給需要的小動物好不好？」</td>
+          </tr>
+          <tr>
+            <td class="nowrap">二、尋寶命名<br>（階段一）</td>
+            <td class="nowrap">3–4 分鐘／關</td>
+            <td>刮開 5 個雪堆（需超過 65%），將禮物拖進雪橇袋中。</td>
+            <td>練習<strong>「顏色／觸感＋物品」</strong>片語（如：紅色的長圍巾、軟綿綿的枕頭）。刮一半時先猜謎再揭曉。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">三、聽覺配對<br>（階段二）</td>
+            <td class="nowrap">4–5 分鐘／關</td>
+            <td>點擊 5 位角色聆聽困難，從雪橇挑選正確禮物並送出。</td>
+            <td>聽完語音後先問：「<strong>他怎麼了？</strong>」再問「<strong>哪一個禮物可以幫他？為什麼？</strong>」，鼓勵孩子說出原因。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">四、類化延伸</td>
+            <td class="nowrap">3–5 分鐘</td>
+            <td>離開螢幕，連結家中的真實物品或繪本情境進行角色扮演。</td>
+            <td>例如拿家裡的牙刷、圍巾或小雨傘，請孩子當聖誕老公公送給玩偶或爸媽，並說出：「這個送給你，因為……」。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 4: FULL 15-PAIR REFERENCE TABLE -->
+  <section class="sec">
+    <h2>全 3 關 15 組詞彙與共玩引導總表</h2>
+    <p class="measure">以下完整收錄遊戲內 15 組「禮物 × 角色需求」配對，方便治療師備課記錄目標詞彙，或家長在共玩時直接參考提問方式。</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>關卡</th>
+            <th>禮物名稱（詞彙目標）</th>
+            <th>收禮角色</th>
+            <th>角色遇到的困難（聽覺線索）</th>
+            <th>共玩引導提問與延伸詞彙</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="nowrap">第一關</td>
+            <td><strong>紅色的長圍巾</strong></td>
+            <td>長頸鹿</td>
+            <td>「哈啾！我的脖子好長好冷喔！」</td>
+            <td>問：「冷的時候要圍什麼？」延伸：保暖、長長的。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第一關</td>
+            <td><strong>黃色的圓形小鼓</strong></td>
+            <td>小青蛙</td>
+            <td>「呱呱！我想開音樂會，可是少了敲打的樂器！」</td>
+            <td>帶孩子拍手模仿「咚咚咚」節奏。延伸：樂器、敲打。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第一關</td>
+            <td><strong>會發光的手電筒</strong></td>
+            <td>小貓頭鷹</td>
+            <td>「嗚嗚，這裡好暗喔，我好怕黑！」</td>
+            <td>問：「晚上停電暗暗的可以用什麼照亮？」延伸：發亮、安心。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第一關</td>
+            <td><strong>香甜的胡蘿蔔蛋糕</strong></td>
+            <td>小白兔</td>
+            <td>「咕嚕咕嚕，我的肚子好餓喔，好想吃甜甜的點心！」</td>
+            <td>模仿「咕嚕咕嚕」肚子叫。延伸：點心、香甜。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第一關</td>
+            <td><strong>彩色的雨傘</strong></td>
+            <td>小鴨鴨</td>
+            <td>「嘎嘎！下大雨了，我需要東西幫我擋雨！」</td>
+            <td>問：「下雨出門除了雨傘還能穿什麼？」（雨衣、雨鞋）。</td>
+          </tr>
+
+          <tr>
+            <td class="nowrap">第二關</td>
+            <td><strong>大大的牙刷</strong></td>
+            <td>小河馬</td>
+            <td>「啊！我剛吃完糖果，牙齒黏黏的需要刷刷牙！」</td>
+            <td>請孩子比出「刷刷刷」動作。延伸：蛀牙、乾淨。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第二關</td>
+            <td><strong>軟綿綿的雲朵枕頭</strong></td>
+            <td>小熊</td>
+            <td>「哈欠！我好想睡覺喔，可是頭底下硬邦邦的！」</td>
+            <td>比較「硬邦邦」與「軟綿綿」的相反詞概念。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第二關</td>
+            <td><strong>彩色的蠟筆盒</strong></td>
+            <td>愛畫畫的小妹妹</td>
+            <td>「我想把聖誕樹畫得五彩繽紛，可是沒有顏色！」</td>
+            <td>一起數數看畫面上有哪些顏色。延伸：五彩繽紛、塗色。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第二關</td>
+            <td><strong>圓圓的放大鏡</strong></td>
+            <td>找螞蟻的小弟弟</td>
+            <td>「草叢裡的小螞蟻好小好小，我看不清楚耶！」</td>
+            <td>比較「好小」和「放大變清楚」的視覺大小概念。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第二關</td>
+            <td><strong>綠色的小澆花器</strong></td>
+            <td>小瓢蟲</td>
+            <td>「哎呀，小花口渴垂頭喪氣了，需要幫它澆點水！」</td>
+            <td>帶孩子理解「植物也需要喝水」的擬人照顧概念。</td>
+          </tr>
+
+          <tr>
+            <td class="nowrap">第三關</td>
+            <td><strong>黑白相間的足球</strong></td>
+            <td>小狗</td>
+            <td>「汪汪！我想在草地上跟大家一起踢球玩！」</td>
+            <td>區辨動作動詞：用「腳踢」足球 vs 用「手拍」籃球。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第三關</td>
+            <td><strong>可愛的 OK 繃</strong></td>
+            <td>小猴子</td>
+            <td>「嗚嗚，我爬樹不小心擦破皮了，需要把傷口貼起來！」</td>
+            <td>練習同理安慰：「呼呼，貼起來就不痛囉！」。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第三關</td>
+            <td><strong>木頭小梯子</strong></td>
+            <td>小狐狸</td>
+            <td>「樹上的紅蘋果長得好高喔，我怎麼跳都摘不到！」</td>
+            <td>思考高低的空間解決策略：「太高摘不到怎麼辦？」。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第三關</td>
+            <td><strong>粉紅色的游泳圈</strong></td>
+            <td>小貓咪</td>
+            <td>「喵！我好想下水游泳，可是我怕沉下去！」</td>
+            <td>連結安全知識：下水保護工具、浮起來與沉下去。</td>
+          </tr>
+          <tr>
+            <td class="nowrap">第三關</td>
+            <td><strong>亮晶晶的金色星星</strong></td>
+            <td>佈置聖誕樹的小朋友</td>
+            <td>「聖誕樹掛滿彩球了，就差最頂端那顆閃亮亮的裝飾！」</td>
+            <td>練習空間位置詞：「最上面／頂端」。延伸：閃亮亮、裝飾。</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="doc-footer">
+    <span>製作：悠悠語言治療師 · 適用搭配《聖誕老公公的送禮大冒險》互動遊戲</span>
+    <span>可點擊右上角列印或匯出為 A4 PDF 供課堂與居家共玩參考</span>
+  </footer>
+
+</body>
+</html>
