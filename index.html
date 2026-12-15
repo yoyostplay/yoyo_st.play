@@ -418,6 +418,45 @@
       box-shadow: 0 3px 0 #1b6b61, 0 6px 14px rgba(42, 157, 143, 0.3);
     }
 
+    .start-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+      margin-top: 2px;
+    }
+
+    .guide-link-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 24px;
+      border-radius: 999px;
+      border: 2.5px solid #c5e3d8;
+      background: #f2fbf7;
+      color: #1b6b58;
+      font-family: inherit;
+      font-size: clamp(0.95rem, 2.2vw, 1.05rem);
+      font-weight: 800;
+      text-decoration: none;
+      cursor: pointer;
+      box-shadow: 0 4px 0 #c5e3d8, 0 8px 18px rgba(27, 107, 88, 0.12);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .guide-link-btn:hover {
+      background: #e5f7ef;
+      border-color: #9ad4bf;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 0 #a8dac7, 0 12px 22px rgba(27, 107, 88, 0.18);
+    }
+
+    .guide-link-btn:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 #a8dac7, 0 4px 10px rgba(27, 107, 88, 0.14);
+    }
+
     /* ================= STAGE 1: SCRATCH SNOW + DRAG GIFT TO SLEIGH BAG ================= */
     .stage1-layout {
       display: flex;
@@ -1440,10 +1479,16 @@
         <div id="startArt" class="start-illustration"></div>
         <h1 class="start-title">聖誕老公公的送禮大冒險</h1>
         <p class="start-subtitle">總共 3 關、15 個禮物！幫忙把雪地裡的禮物裝進雪橇，送給需要的小動物與小朋友吧！</p>
-        <button id="startBtn" class="big-cta-btn" type="button">
-          <span aria-hidden="true">▶</span>
-          <span>開始冒險！</span>
-        </button>
+        <div class="start-actions">
+          <button id="startBtn" class="big-cta-btn" type="button">
+            <span aria-hidden="true">▶</span>
+            <span>開始冒險！</span>
+          </button>
+          <a id="guideLinkBtn" class="guide-link-btn" href="./santa_gift_lesson_plan.html">
+            <span aria-hidden="true">📖</span>
+            <span>遊戲說明書與配對引導</span>
+          </a>
+        </div>
         <div class="card-credit">製作：悠悠語言治療師</div>
       </section>
 
